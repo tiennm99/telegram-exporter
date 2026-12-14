@@ -7,8 +7,8 @@ import (
 
 	"github.com/iyear/tdl/core/tmedia"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/naming"
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/naming"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
 )
 
 const dialog = int64(1234567890)

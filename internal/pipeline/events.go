@@ -3,7 +3,7 @@ package pipeline
 import (
 	"time"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
 )
 
 // Events receives a run's per-item lifecycle.

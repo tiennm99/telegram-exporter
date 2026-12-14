@@ -9,7 +9,7 @@ import (
 	"syscall"
 	"testing"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/pipeline"
+	"github.com/tiennm99/telegram-exporter/internal/pipeline"
 	"time"
 )
 

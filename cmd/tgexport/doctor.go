@@ -12,9 +12,9 @@ import (
 
 	"github.com/iyear/tdl/core/dcpool"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/remote"
-	"github.com/tiennm99dev/telegram-exporter/internal/tdlkv"
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/remote"
+	"github.com/tiennm99/telegram-exporter/internal/tdlkv"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
 )
 
 // doctorCmd reports whether the two halves this tool depends on are usable: an

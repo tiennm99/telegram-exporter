@@ -11,7 +11,7 @@ import (
 	"github.com/rclone/rclone/fs/filter"
 	"github.com/rclone/rclone/fs/operations"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/naming"
+	"github.com/tiennm99/telegram-exporter/internal/naming"
 )
 
 // object is what the index remembers about one stored file.

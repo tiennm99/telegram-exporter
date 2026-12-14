@@ -13,7 +13,7 @@ import (
 	"github.com/iyear/tdl/core/dcpool"
 	"github.com/iyear/tdl/core/downloader"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
 )
 
 // DownloadOptions configures a download run.

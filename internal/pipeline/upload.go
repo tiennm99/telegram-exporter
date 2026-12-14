@@ -9,7 +9,7 @@ import (
 	"github.com/rclone/rclone/fs"
 	"github.com/rclone/rclone/fs/operations"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
 )
 
 // uploadAttempts is how many times a file is offered to the remote before the

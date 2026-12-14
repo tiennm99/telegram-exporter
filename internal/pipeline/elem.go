@@ -15,8 +15,8 @@ import (
 
 	"github.com/iyear/tdl/core/downloader"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/naming"
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/naming"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
 )
 
 // partSuffix marks a download that is still in flight.

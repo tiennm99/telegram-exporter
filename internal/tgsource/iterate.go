@@ -11,7 +11,7 @@ import (
 
 	"github.com/iyear/tdl/core/tmedia"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/naming"
+	"github.com/tiennm99/telegram-exporter/internal/naming"
 )
 
 // Item is one downloadable media message.

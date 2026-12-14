@@ -14,11 +14,11 @@ import (
 	rclonefs "github.com/rclone/rclone/fs"
 	"github.com/rclone/rclone/fs/operations"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/remote"
-	"github.com/tiennm99dev/telegram-exporter/internal/report"
-	"github.com/tiennm99dev/telegram-exporter/internal/tdlkv"
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
-	"github.com/tiennm99dev/telegram-exporter/internal/verify"
+	"github.com/tiennm99/telegram-exporter/internal/remote"
+	"github.com/tiennm99/telegram-exporter/internal/report"
+	"github.com/tiennm99/telegram-exporter/internal/tdlkv"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/verify"
 )
 
 // verifyCmd reports whether a chat is fully archived on a remote.

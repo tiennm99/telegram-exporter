@@ -9,8 +9,8 @@ import (
 	"github.com/vbauerster/mpb/v8"
 	"github.com/vbauerster/mpb/v8/decor"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/pipeline"
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/pipeline"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
 )
 
 // nameWidth is how much of a filename a per-file bar shows. Telegram names run

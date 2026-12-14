@@ -18,8 +18,8 @@ import (
 	"io"
 	"sort"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/naming"
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/naming"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
 )
 
 // Index is the part of a remote snapshot verification needs.

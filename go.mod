@@ -1,4 +1,4 @@
-module github.com/tiennm99dev/telegram-exporter
+module github.com/tiennm99/telegram-exporter
 
 go 1.27.1
 

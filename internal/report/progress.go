@@ -8,8 +8,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/pipeline"
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/pipeline"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
 )
 
 // statsInterval is how often a redirected run prints a line.

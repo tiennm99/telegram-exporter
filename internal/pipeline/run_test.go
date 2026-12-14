@@ -16,7 +16,7 @@ import (
 
 	"github.com/iyear/tdl/core/tmedia"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
 )
 
 // These exercise Run's composition rather than its parts. Everything underneath

@@ -11,9 +11,9 @@ import (
 	"github.com/iyear/tdl/core/dcpool"
 	tdlstorage "github.com/iyear/tdl/core/storage"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/report"
-	"github.com/tiennm99dev/telegram-exporter/internal/tdlkv"
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/report"
+	"github.com/tiennm99/telegram-exporter/internal/tdlkv"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
 )
 
 // listCmd prints every media message in a chat as `id<TAB>size<TAB>name`.

@@ -19,7 +19,7 @@ import (
 	// selection is a property of the binary, so the import lives here rather
 	// than in a library package where it would leak into every importer and
 	// make the `slim` build tag meaningless.
-	_ "github.com/tiennm99dev/telegram-exporter/internal/backends"
+	_ "github.com/tiennm99/telegram-exporter/internal/backends"
 )
 
 // Exit codes, matching the shell pipeline so existing habits and any wrapper

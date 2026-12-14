@@ -11,7 +11,7 @@ import (
 
 	"github.com/iyear/tdl/core/tmedia"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/naming"
+	"github.com/tiennm99/telegram-exporter/internal/naming"
 )
 
 // ErrGone marks a message this run can no longer fetch: it was deleted, it no

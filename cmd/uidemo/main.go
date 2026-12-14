@@ -11,10 +11,10 @@ import (
 	"github.com/iyear/tdl/core/tmedia"
 	"github.com/rclone/rclone/fs"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/pipeline"
-	"github.com/tiennm99dev/telegram-exporter/internal/report"
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
-	"github.com/tiennm99dev/telegram-exporter/internal/verify"
+	"github.com/tiennm99/telegram-exporter/internal/pipeline"
+	"github.com/tiennm99/telegram-exporter/internal/report"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/verify"
 )
 
 func item(id int, name string, size int64) tgsource.Item {

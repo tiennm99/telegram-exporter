@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/verify"
+	"github.com/tiennm99/telegram-exporter/internal/verify"
 )
 
 // writeSurvey states what the chat holds and how much of it is already archived,

@@ -13,12 +13,12 @@ import (
 	tdlstorage "github.com/iyear/tdl/core/storage"
 	"github.com/rclone/rclone/fs"
 
-	"github.com/tiennm99dev/telegram-exporter/internal/pipeline"
-	"github.com/tiennm99dev/telegram-exporter/internal/remote"
-	"github.com/tiennm99dev/telegram-exporter/internal/report"
-	"github.com/tiennm99dev/telegram-exporter/internal/tdlkv"
-	"github.com/tiennm99dev/telegram-exporter/internal/tgsource"
-	"github.com/tiennm99dev/telegram-exporter/internal/verify"
+	"github.com/tiennm99/telegram-exporter/internal/pipeline"
+	"github.com/tiennm99/telegram-exporter/internal/remote"
+	"github.com/tiennm99/telegram-exporter/internal/report"
+	"github.com/tiennm99/telegram-exporter/internal/tdlkv"
+	"github.com/tiennm99/telegram-exporter/internal/tgsource"
+	"github.com/tiennm99/telegram-exporter/internal/verify"
 )
 
 // syncCmd archives a chat to a remote: read the chat, skip what is already
